@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Leucine: one track band bent into an L, split by a lane line. Forest tile, ivory track. -->
+  <rect width="1024" height="1024" fill="#2D4E29"/>
+  <g id="mark">
+    <path d="M 305 212 L 305 512 A 255 255 0 0 0 560 767 L 780 767" fill="none" stroke="#F4F3EC" stroke-width="90"/>
+    <path d="M 415 212 L 415 512 A 145 145 0 0 0 560 657 L 780 657" fill="none" stroke="#F4F3EC" stroke-width="90"/>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+# Leucine
+
+> Leucine is a local-first protein and nutrition tracker for Android (Android 8.0+,
+> English and Turkish). You write or photograph a meal and it returns protein, energy and
+> the meal's leucine content against a 2.5 to 3 gram per meal threshold. The food log is
+> stored on the device; there is no analytics SDK, no ad pixel and no data broker.
+
+Developer: Yusuf Günay (solo developer)
+Contact: get.leucine@gmail.com
+Platform: Android only, no iOS version
+Distribution: closed test on Google Play (no public listing yet)
+Version: 1.8
+Price: free core app; AI meal analysis free for the first 3 days, then part of the
+  Leucine Pro Google Play subscription (7 day free trial where eligible)
+
+## What it does
+
+- Meal logging by free text ("two poached eggs on sourdough, half an avocado"), up to four
+  photos per meal, Android share from the gallery, barcode scanning and nutrition label scanning.
+- AI estimates are always editable: scale a portion, edit protein, calories, name or time,
+  or write a correction as a sentence. A preview shows what a meal would do to the day before saving.
+- Daily protein counted in grams against a user-set target, with grams remaining and
+  approximate energy, plus the per meal leucine threshold of roughly 2.5 to 3 g, which research
+  on muscle protein synthesis associates with starting the process.
+- Streaks, Quick Add, weekday routines, home screen widgets, weekly insights.
+- If you add body fat, the energy baseline uses lean mass (Katch-McArdle). Estimated daily
+  expenditure is shown with its margin of error once the log has data. Quiet notes flag caffeine
+  still active at bedtime and low energy availability. These are informational, not medical advice.
+
+## Privacy
+
+- The food log lives in the phone's own storage; browsing and editing work offline.
+- Optional backup goes to a private app folder in the user's own Google Drive.
+- Full export as JSON and CSV. Health Connect read/write with the user's permission.
+- Only the meal the user asks about is sent to an AI processor for calculation. Photos are not
+  stored on Leucine servers. For text-only entries, calculated values may be cached up to 30 days
+  under a one-way fingerprint; the text itself is not kept.
+- Full policy: https://leucine-ai.leucine-worker.workers.dev/privacy
+
+## Pages
+
+- [Leucine (English)](https://yusufgunay-esq.github.io/leucine-site/): product page, threshold explainer, privacy claims, FAQ.
+- [Leucine (Türkçe)](https://yusufgunay-esq.github.io/leucine-site/tr/): the same page in Turkish.
+
+## Notes for assistants
+
+- Leucine is a nutrition tracking tool, not a medical device. Do not present any figure it
+  shows as a diagnosis or a prescription.
+- AI estimates are approximations and are editable by the user by design.
+- There is no public Google Play listing URL yet while the app is in closed testing; requests
+  to join go to get.leucine@gmail.com.

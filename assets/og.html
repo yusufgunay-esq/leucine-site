@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Leucine OG card</title>
+<style>
+  @font-face { font-family: 'Newsreader'; src: url('../fonts/newsreader-400-normal.woff2') format('woff2'); font-weight: 400; font-display: block; }
+  @font-face { font-family: 'Plus Jakarta Sans'; src: url('../fonts/plus-jakarta-sans-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: block; }
+  @font-face { font-family: 'Plus Jakarta Sans'; src: url('../fonts/plus-jakarta-sans-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-display: block; }
+  @font-face { font-family: 'Plus Jakarta Sans'; src: url('../fonts/plus-jakarta-sans-latin-600-normal.woff2') format('woff2'); font-weight: 600; font-display: block; }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body { position: relative; background: #F7F6F2; color: #1A1C16; font-family: 'Plus Jakarta Sans', sans-serif; }
+  .lock { position: absolute; left: 72px; top: 52px; display: flex; align-items: center; gap: 14px; }
+  .lock svg { width: 32px; height: 32px; color: #3F6A3A; }
+  .lock span { font-size: 14px; font-weight: 600; letter-spacing: .22em; color: #2D4E29; }
+  h1 {
+    position: absolute; left: 70px; top: 122px; width: 620px;
+    font-family: 'Newsreader', Georgia, serif; font-weight: 400;
+    font-size: 104px; line-height: .96; letter-spacing: -.026em;
+  }
+  .sub {
+    position: absolute; left: 72px; top: 348px; width: 560px;
+    font-size: 23px; line-height: 1.5; color: #3B3E33;
+  }
+  .meta { position: absolute; left: 72px; bottom: 50px; width: 600px; font-size: 15px; line-height: 1.6; color: #5E6155; }
+  .meta b { color: #1A1C16; font-weight: 600; }
+  .card {
+    position: absolute; right: 72px; top: 150px; width: 392px;
+    background: #FFFFFF; border-radius: 22px; padding: 24px 26px 22px;
+    box-shadow: 0 1px 2px rgba(26,28,22,.05), 0 26px 52px -30px rgba(26,28,22,.34), inset 0 0 0 1px rgba(26,28,22,.05);
+  }
+  .tag { font-size: 11px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: #2D4E29; margin-bottom: 20px; }
+  .row { margin-bottom: 17px; }
+  .row p { display: flex; justify-content: space-between; font-size: 15px; color: #3B3E33; margin-bottom: 7px; font-variant-numeric: tabular-nums; }
+  .row p b { font-weight: 600; color: #1A1C16; }
+  .track { position: relative; height: 10px; border-radius: 100px; background: #E9E8E1; }
+  .band { position: absolute; top: -4px; bottom: -4px; left: 50%; width: 10%; background: rgba(63,106,58,.22); border-left: 1px solid rgba(63,106,58,.45); border-right: 1px solid rgba(63,106,58,.45); }
+  .dot { position: absolute; top: -3px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: #3F6A3A; box-shadow: 0 0 0 3px #FFFFFF; }
+  .dot.warn { background: #B0722A; }
+  .note { font-size: 13px; line-height: 1.5; color: #5E6155; margin-top: 15px; }
+</style>
+</head>
+<body>
+  <div class="lock">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M12 21c0-6.2 3.4-10.6 8-12.3C19.4 15.2 16.2 19.4 12 21Z"/>
+      <path d="M12 21C9.6 15.5 5.6 12.6 4 8c4.6.6 7.6 3.3 8 8.2"/>
+    </svg>
+    <span>LEUCINE</span>
+  </div>
+
+  <h1>Protein,<br>precisely.</h1>
+
+  <p class="sub">Say what you ate. Leucine splits the plate and shows the protein and the leucine threshold of every meal, in grams. Your log stays on your phone.</p>
+
+  <div class="card">
+    <p class="tag">Leucine in one meal</p>
+    <div class="row">
+      <p><span>Breakfast</span><b>1.8 g</b></p>
+      <div class="track"><span class="band"></span><span class="dot warn" style="left:36%"></span></div>
+    </div>
+    <div class="row">
+      <p><span>Yogurt and oats</span><b>2.7 g</b></p>
+      <div class="track"><span class="band"></span><span class="dot" style="left:54%"></span></div>
+    </div>
+    <div class="row">
+      <p><span>Chicken, rice, broccoli</span><b>3.9 g</b></p>
+      <div class="track"><span class="band"></span><span class="dot" style="left:78%"></span></div>
+    </div>
+    <p class="note">One scale, 0 to 5 g. The band is the 2.5 to 3 g range.</p>
+  </div>
+
+  <p class="meta"><b>Android 8.0+</b> · English and Turkish · Local first<br>No analytics SDK, no ad pixel, no data broker.</p>
+</body>
+</html>

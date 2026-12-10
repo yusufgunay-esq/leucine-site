@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leucine. Protein, precisely.</title>
+<meta name="description" content="A calm, local-first protein tracker for Android. Write or photograph a meal and Leucine splits it into grams of protein and leucine. Your food log stays on your phone.">
+<meta name="theme-color" content="#F7F6F2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0E0B" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://yusufgunay-esq.github.io/leucine-site/">
+<link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/leucine-site/">
+<link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/leucine-site/tr/">
+<link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/leucine-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leucine">
+<meta property="og:title" content="Leucine. Protein, precisely.">
+<meta property="og:description" content="Write or photograph a meal and get the grams. A local-first protein tracker for Android that shows the leucine threshold of every meal.">
+<meta property="og:url" content="https://yusufgunay-esq.github.io/leucine-site/">
+<meta property="og:image" content="https://yusufgunay-esq.github.io/leucine-site/assets/img/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Leucine: a daily protein ring at 148 of 150 grams, with the leucine threshold of each meal beside it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Leucine. Protein, precisely.">
+<meta name="twitter:description" content="Write or photograph a meal and get the grams. Local-first protein tracking for Android.">
+<meta name="twitter:image" content="https://yusufgunay-esq.github.io/leucine-site/assets/img/og-en.png">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/newsreader-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://yusufgunay-esq.github.io/leucine-site/#website",
+      "url": "https://yusufgunay-esq.github.io/leucine-site/",
+      "name": "Leucine",
+      "inLanguage": ["en", "tr"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Leucine",
+      "applicationCategory": "HealthAndFitnessApplication",
+      "operatingSystem": "Android 8.0 or newer",
+      "url": "https://yusufgunay-esq.github.io/leucine-site/",
+      "description": "Leucine is a local-first protein and nutrition tracker for Android. You write or photograph a meal and it returns protein, energy and the leucine content of that meal against a 2.5 to 3 gram per meal threshold. The food log is stored on the device.",
+      "softwareVersion": "1.8",
+      "featureList": [
+        "Meal logging by free text, photo, Android share, barcode or nutrition label",
+        "Daily protein against a user set target, in grams",
+        "Per meal leucine threshold of about 2.5 to 3 grams",
+        "Editable AI estimates and portion scaling",
+        "Streaks, Quick Add, weekday routines, home screen widgets, weekly insights",
+        "On device storage, optional private Google Drive backup, JSON and CSV export, Health Connect"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free to use. AI meal analysis is free for the first 3 days; Leucine Pro is a Google Play subscription."
+      },
+      "publisher": { "@type": "Organization", "name": "Yusuf Günay", "email": "get.leucine@gmail.com" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Leucine cost?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The core app is free: history, editing, streaks, Quick Add, backup and themes. AI meal analysis is free for your first 3 days within a fair use limit. After that it is part of Leucine Pro, a Google Play subscription that starts with a 7 day free trial for eligible subscribers. Google Play shows the price in your currency before you confirm." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is my food log stored?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On your phone. Browsing and editing work offline. If you want a copy, Leucine backs up to a private app folder in your own Google Drive, and you can export everything as JSON or CSV. There is no analytics SDK, no ad pixel and no data broker in the app." }
+        },
+        {
+          "@type": "Question",
+          "name": "What leaves the device?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Only the meal you ask about. When you request an AI analysis, that meal is sent to the AI processor to be calculated. Photos are not stored on the servers. For text only entries the calculated values may be cached for up to 30 days under a one way fingerprint; the text itself is not kept." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why leucine and not just calories?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Research on muscle protein synthesis points to roughly 2.5 to 3 grams of leucine in a single meal as the amount associated with starting the process. Leucine therefore counts the meal, not only the day, and shows which meals reached that range. This is information about your food, not medical advice." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which phones and languages?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Android 8.0 and newer, in English and Turkish, with light and dark themes. There is no iOS version yet." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<noscript><style>.r{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead" id="top">
+  <div class="wrap masthead__in">
+    <a class="brand" href="./">
+      <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <path d="M12 21c0-6.2 3.4-10.6 8-12.3C19.4 15.2 16.2 19.4 12 21Z"/>
+        <path d="M12 21C9.6 15.5 5.6 12.6 4 8c4.6.6 7.6 3.3 8 8.2"/>
+      </svg>
+      <span class="brand__word">Leucine</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#how">How it goes</a>
+      <a href="#threshold">The threshold</a>
+      <a href="#data">Your data</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <div class="masthead__end">
+      <a class="lang" href="tr/" hreflang="tr">Türkçe</a>
+      <a class="btn btn--primary btn--sm" href="mailto:get.leucine@gmail.com?subject=Leucine%20beta">Ask for a beta seat</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Android · Local first</p>
+        <h1 class="r">Protein,<br>precisely.</h1>
+        <p class="lede">Say what you ate the way you would text a friend. Leucine splits the plate and hands back the grams, meal by meal. Your food log stays on your phone.</p>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="mailto:get.leucine@gmail.com?subject=Leucine%20beta">Ask for a beta seat</a>
+          <a class="btn btn--ghost" href="#how">See how it goes</a>
+        </div>
+        <p class="small hero__note">Closed test on Android. We answer with a link to join. Android 8.0 and newer.</p>
+      </div>
+
+      <figure class="demo">
+        <div class="demo__head">
+          <span class="demo__tag">New entry</span>
+          <span class="demo__time num">Today 20:14</span>
+        </div>
+        <p class="demo__sentence" id="sentence"><span id="sentence-text"></span><span class="caret" id="caret" aria-hidden="true"></span></p>
+        <ul class="demo__parts" id="parts"></ul>
+        <div class="demo__total">
+          <div>
+            <p class="eyebrow">Protein</p>
+            <p class="demo__gram"><span class="num" id="protein">0</span><span>g</span></p>
+          </div>
+          <p class="demo__kcal num"><span id="kcal">0</span> kcal<br>against a 150 g day</p>
+        </div>
+        <div class="meter">
+          <p class="meter__label"><span>Leucine <span class="num" id="leu">0</span> g</span><span class="meter__state" id="leu-state"></span></p>
+          <div class="meter__track">
+            <span class="meter__band" style="left:50%;width:10%"></span>
+            <span class="meter__dot" id="leu-dot" style="transform:translate3d(0,0,0)"></span>
+          </div>
+          <p class="meter__scale"><span>0</span><span>2.5&nbsp;to&nbsp;3 g threshold</span><span>5 g</span></p>
+        </div>
+        <div class="demo__chips" id="chips" role="group" aria-label="Example meals"></div>
+        <p class="demo__foot">Example entries. Every number is editable in the app.</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="threshold">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow r">The threshold</p>
+        <h2 class="r" style="--i:1">A day of protein arrives as meals.</h2>
+        <p class="body-dim r" style="--i:2">Research on muscle protein synthesis points to roughly 2.5 to 3 grams of leucine in a single meal as the amount associated with getting the process going. Leucine counts that per meal, beside your daily total, so you can see which plate did the job and which one fell short.</p>
+      </div>
+      <div class="plate r" style="--i:1">
+        <div class="scale">
+          <div class="scale__item">
+            <p class="scale__head"><span class="scale__name">Breakfast: two poached eggs on sourdough</span><span class="scale__g num">1.8 g</span></p>
+            <div class="scale__track"><span class="scale__band"></span><span class="scale__dot scale__dot--under" style="left:36%"></span></div>
+          </div>
+          <div class="scale__item">
+            <p class="scale__head"><span class="scale__name">Snack: Greek yogurt with oats and berries</span><span class="scale__g num">2.7 g</span></p>
+            <div class="scale__track"><span class="scale__band"></span><span class="scale__dot" style="left:54%"></span></div>
+          </div>
+          <div class="scale__item">
+            <p class="scale__head"><span class="scale__name">Dinner: chicken breast with rice and broccoli</span><span class="scale__g num">3.9 g</span></p>
+            <div class="scale__track"><span class="scale__band"></span><span class="scale__dot" style="left:78%"></span></div>
+          </div>
+          <p class="scale__axis"><span>0</span><span>threshold, 2.5 to 3 g</span><span>5 g</span></p>
+          <p class="scale__note">Grams of leucine in one meal, on the same 0 to 5 g scale. The shaded band is the range research on muscle protein synthesis associates with starting the process.</p>
+        </div>
+      </div>
+      <p class="small r">Leucine is a food log, not a doctor. The threshold is there to inform you, never to diagnose.</p>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow r">How it goes</p>
+        <h2 class="r" style="--i:1">Four things, then you are done.</h2>
+      </div>
+      <ol class="steps">
+        <li class="r">
+          <span class="steps__n">01</span>
+          <div class="steps__body">
+            <h3>Write it or snap it</h3>
+            <p>Two poached eggs on sourdough is enough. Add up to four photos of the plate, share them straight from the gallery, or read the barcode or the nutrition label on the pack. The meal comes back split into its parts, with protein and energy beside each one.</p>
+          </div>
+          <p class="steps__aside">Android share, barcode and label scanning are all one tap from the day sheet.</p>
+        </li>
+        <li class="r">
+          <span class="steps__n">02</span>
+          <div class="steps__body">
+            <h3>Change anything</h3>
+            <p>Scale a portion and the macros follow it. Edit protein, calories, the name or the time by hand whenever an estimate is wrong, or write the correction as a sentence: make that half a plate. You see what a meal would do to your day before you save it.</p>
+          </div>
+          <p class="steps__aside">No estimate is final because a model said so.</p>
+        </li>
+        <li class="r">
+          <span class="steps__n">03</span>
+          <div class="steps__body">
+            <h3>One number, then the week</h3>
+            <p>Your daily protein counts against the target you set, with grams remaining and approximate energy beside it. Seven days at a glance, a streak for the days you hit, Quick Add for the meals you repeat, weekday routines and home screen widgets so the log does not depend on your memory.</p>
+          </div>
+          <p class="steps__aside">Weekly insights read your own log back to you.</p>
+        </li>
+        <li class="r">
+          <span class="steps__n">04</span>
+          <div class="steps__body">
+            <h3>Notes from your own numbers</h3>
+            <p>Add your body fat and the energy baseline is calculated from lean mass. As the log grows, your estimated daily expenditure appears with its margin of error. Quiet notes point out caffeine still active at bedtime and low energy availability.</p>
+          </div>
+          <p class="steps__aside">Information about your data, not medical advice.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="inside">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow r">Inside</p>
+        <h2 class="r" style="--i:1">Six screens, no noise.</h2>
+      </div>
+      <div class="plates r" style="--i:1">
+        <figure><img src="undefinedassets/img/shot-1.webp" srcset="undefinedassets/img/shot-1-sm.webp 360w, undefinedassets/img/shot-1.webp 720w" sizes="(max-width: 640px) 74vw, (max-width: 1180px) 24vw, 260px" width="720" height="1280" loading="lazy" decoding="async" alt="The write or snap screen: a typed meal description above a photo strip."></figure>
+        <figure><img src="undefinedassets/img/shot-2.webp" srcset="undefinedassets/img/shot-2-sm.webp 360w, undefinedassets/img/shot-2.webp 720w" sizes="(max-width: 640px) 74vw, (max-width: 1180px) 24vw, 260px" width="720" height="1280" loading="lazy" decoding="async" alt="Fix anything: an estimated meal card with editable protein, calories and a scale portion control."></figure>
+        <figure><img src="undefinedassets/img/shot-3.webp" srcset="undefinedassets/img/shot-3-sm.webp 360w, undefinedassets/img/shot-3.webp 720w" sizes="(max-width: 640px) 74vw, (max-width: 1180px) 24vw, 260px" width="720" height="1280" loading="lazy" decoding="async" alt="One number that matters: the daily protein ring at 148 of 150 grams with per meal leucine dots."></figure>
+        <figure><img src="undefinedassets/img/shot-4.webp" srcset="undefinedassets/img/shot-4-sm.webp 360w, undefinedassets/img/shot-4.webp 720w" sizes="(max-width: 640px) 74vw, (max-width: 1180px) 24vw, 260px" width="720" height="1280" loading="lazy" decoding="async" alt="Weekly insights: seven days of protein bars with averages and notes."></figure>
+        <figure><img src="undefinedassets/img/shot-5.webp" srcset="undefinedassets/img/shot-5-sm.webp 360w, undefinedassets/img/shot-5.webp 720w" sizes="(max-width: 640px) 74vw, (max-width: 1180px) 24vw, 260px" width="720" height="1280" loading="lazy" decoding="async" alt="Routines and habits: weekday routine list with streaks and Quick Add entries."></figure>
+        <figure><img src="undefinedassets/img/shot-6.webp" srcset="undefinedassets/img/shot-6-sm.webp 360w, undefinedassets/img/shot-6.webp 720w" sizes="(max-width: 640px) 74vw, (max-width: 1180px) 24vw, 260px" width="720" height="1280" loading="lazy" decoding="async" alt="Privacy screen: on device storage, Google Drive backup and export options."></figure>
+      </div>
+      <div class="pill-row r">
+        <span class="pill">English and Turkish</span>
+        <span class="pill">Light and dark</span>
+        <span class="pill">Barcode and label scanning</span>
+        <span class="pill">Share from the gallery</span>
+        <span class="pill">Home screen widgets</span>
+        <span class="pill">Offline browsing and editing</span>
+        <span class="pill">Health Connect</span>
+        <span class="pill">Adjustable haptics and sound</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="data">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow r">Your body. Your data.</p>
+        <h2 class="r" style="--i:1">No analytics SDK. No ad pixel. No broker.</h2>
+      </div>
+      <ul class="claims">
+        <li class="r">
+          <span class="claims__k">On the device</span>
+          <span class="claims__v">The food log lives in your phone's own storage. <strong>Browsing and editing work offline</strong>, on a plane, with no account in the way.</span>
+        </li>
+        <li class="r">
+          <span class="claims__k">Your own Drive</span>
+          <span class="claims__v">Want a copy? Leucine backs up to a <strong>private app folder in your Google Drive</strong>. Not our bucket, your account.</span>
+        </li>
+        <li class="r">
+          <span class="claims__k">Yours to take</span>
+          <span class="claims__v">Everything leaves as <strong>JSON or CSV</strong> whenever you ask. Health Connect keeps your rows where your other health data already lives.</span>
+        </li>
+        <li class="r">
+          <span class="claims__k">When something leaves</span>
+          <span class="claims__v">Only the meal you ask about goes to the AI processor to be calculated. Photos are not stored on our servers. For text only entries the calculated values may sit in cache for up to 30 days under a one way fingerprint; the text itself is not kept.</span>
+        </li>
+      </ul>
+      <p class="r" style="margin-top:36px"><a class="btn btn--ghost btn--sm" href="https://leucine-ai.leucine-worker.workers.dev/privacy" rel="noopener">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="questions">
+    <div class="wrap">
+      <div class="section__head">
+        <p class="eyebrow r">Questions</p>
+        <h2 class="r" style="--i:1">The short answers.</h2>
+      </div>
+      <div class="faq r">
+        <details>
+          <summary>What does it cost?</summary>
+          <div class="faq__a"><p>The core app is free: history, editing, streaks, Quick Add, backup and themes. AI meal analysis is free for your first three days within a fair use limit. After that it belongs to Leucine Pro, a Google Play subscription that starts with a seven day free trial where eligible. Google Play shows the price in your currency before you confirm.</p></div>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <div class="faq__a"><p>No sign up wall. Logging meals works from the first launch. Purchases run through Google Play, and Health Connect and Drive are connections you switch on yourself.</p></div>
+        </details>
+        <details>
+          <summary>Why leucine and not just calories?</summary>
+          <div class="faq__a"><p>Because a day of protein arrives as separate meals. Research on muscle protein synthesis points to roughly 2.5 to 3 grams of leucine in a single meal as the amount associated with starting the process, so the per meal number tells you something a daily calorie budget cannot. It is information about your food, not medical advice.</p></div>
+        </details>
+        <details>
+          <summary>Does it work offline?</summary>
+          <div class="faq__a"><p>Browsing, editing, streaks and export all work without a connection. An AI analysis needs one, because the calculation runs on the AI processor.</p></div>
+        </details>
+        <details>
+          <summary>Which phones and languages?</summary>
+          <div class="faq__a"><p>Android 8.0 and newer, in English and Turkish, with light and dark themes. There is no iOS version yet.</p></div>
+        </details>
+        <details>
+          <summary>Is it a medical device?</summary>
+          <div class="faq__a"><p>No. Leucine is a nutrition tracking tool. AI estimates are approximations and are not meant to diagnose, treat or prevent anything. For medical or dietary advice, talk to a qualified professional.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="wrap">
+      <h2 class="r">Try it, then decide.</h2>
+      <p class="r" style="--i:1">The app is in a closed test on Android right now. Write us a line and we will send the link to join, then tell us what broke. We do not build a mailing list; the mail is the whole system.</p>
+      <div class="cta-row r" style="--i:2">
+        <a class="btn btn--primary" href="mailto:get.leucine@gmail.com?subject=Leucine%20beta">Ask for a beta seat</a>
+        <a class="btn btn--ghost" href="mailto:get.leucine@gmail.com?subject=Leucine%20question">Ask something first</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <p class="foot__lock">LEUCINE</p>
+        <p class="small" style="margin-top:10px;max-width:34ch">Protein, precisely. A quiet, local-first protein tracker for Android by Yusuf Günay.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#how">How it goes</a></li>
+          <li><a href="#threshold">The threshold</a></li>
+          <li><a href="#data">Your data</a></li>
+          <li><a href="tr/" hreflang="tr">Türkçe sayfa</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:get.leucine@gmail.com">get.leucine@gmail.com</a></li>
+          <li><a href="https://leucine-ai.leucine-worker.workers.dev/privacy" rel="noopener">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__bar">
+      <span>© 2026 Yusuf Günay</span>
+      <span>Leucine is a nutrition tracking tool, not a medical device.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
