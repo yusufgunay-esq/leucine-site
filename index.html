@@ -145,24 +145,34 @@
           <span class="demo__tag">New entry</span>
           <span class="demo__time num">Today 20:14</span>
         </div>
-        <p class="demo__sentence" id="sentence"><span id="sentence-text"></span><span class="caret" id="caret" aria-hidden="true"></span></p>
-        <ul class="demo__parts" id="parts"></ul>
+        <!-- The first entry is written here, not built by script, so the card is complete on the
+             first paint and readable without JS. site.js reads the labels here and keeps MEALS[0] in step with them. -->
+        <p class="demo__sentence" id="sentence"><span id="sentence-text">Two poached eggs on sourdough, half an avocado.</span><span class="caret" id="caret" aria-hidden="true" hidden></span></p>
+        <ul class="demo__parts" id="parts">
+          <li><span>2 poached eggs</span><b class="num">12.4 g</b></li>
+          <li><span>2 slices sourdough</span><b class="num">8.1 g</b></li>
+          <li><span>half an avocado</span><b class="num">2 g</b></li>
+        </ul>
         <div class="demo__total">
           <div>
             <p class="eyebrow">Protein</p>
-            <p class="demo__gram"><span class="num" id="protein">0</span><span>g</span></p>
+            <p class="demo__gram"><span class="num" id="protein">22.5</span><span>g</span></p>
           </div>
-          <p class="demo__kcal num"><span id="kcal">0</span> kcal<br>against a 150 g day</p>
+          <p class="demo__kcal num"><span id="kcal">505</span> kcal<br>against a 150 g day</p>
         </div>
         <div class="meter">
-          <p class="meter__label"><span>Leucine <span class="num" id="leu">0</span> g</span><span class="meter__state" id="leu-state"></span></p>
+          <p class="meter__label"><span>Leucine <span class="num" id="leu">1.8</span> g</span><span class="meter__state" id="leu-state" data-state="under">Below the threshold</span></p>
           <div class="meter__track">
             <span class="meter__band" style="left:50%;width:10%"></span>
             <span class="meter__dot" id="leu-dot" style="transform:translate3d(0,0,0)"></span>
           </div>
           <p class="meter__scale"><span>0</span><span>2.5&nbsp;to&nbsp;3 g threshold</span><span>5 g</span></p>
         </div>
-        <div class="demo__chips" id="chips" role="group" aria-label="Example meals"></div>
+        <div class="demo__chips" id="chips" role="group" aria-label="Example meals">
+          <button type="button" class="chip" aria-pressed="true">Eggs on sourdough</button>
+          <button type="button" class="chip" aria-pressed="false">Yogurt and oats</button>
+          <button type="button" class="chip" aria-pressed="false">Chicken, rice, broccoli</button>
+        </div>
         <p class="demo__foot">Example entries. Every number is editable in the app.</p>
       </figure>
     </div>

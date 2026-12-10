@@ -336,11 +336,14 @@ p { margin: 0 0 18px; }
   cursor: pointer; transition: background-color .25s var(--ease), border-color .25s var(--ease),
               color .25s var(--ease), transform .25s var(--ease);
 }
+.chip[aria-pressed="true"] { background: var(--acc-dim); border-color: var(--acc-line); color: var(--acc-ink); font-weight: 600; }
+/* hover sits after the selected rule on purpose: at equal specificity the later rule wins,
+   and with hover first the already selected chip gave no feedback at all */
 .chip:hover {
   background: var(--surface-elevated); border-color: var(--acc-line); color: var(--acc-ink);
   transform: translateY(-1px);
 }
-.chip[aria-pressed="true"] { background: var(--acc-dim); border-color: var(--acc-line); color: var(--acc-ink); font-weight: 600; }
+.chip[aria-pressed="true"]:hover { background: color-mix(in srgb, var(--acc) 20%, transparent); }
 .demo__foot { margin: 16px 0 0; font-size: 12.5px; color: var(--mut-ink); }
 
 /* ---------- sections ---------- */

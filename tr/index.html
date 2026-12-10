@@ -146,24 +146,34 @@
           <span class="demo__tag">Yeni kayıt</span>
           <span class="demo__time num">Bugün 20:14</span>
         </div>
-        <p class="demo__sentence" id="sentence"><span id="sentence-text"></span><span class="caret" id="caret" aria-hidden="true"></span></p>
-        <ul class="demo__parts" id="parts"></ul>
+        <!-- İlk kayıt betikle değil burada yazılır: kart ilk boyamada tam olur, betik olmadan da okunur.
+             site.js bu değerleri MEALS[0] ile birlikte tutar. -->
+        <p class="demo__sentence" id="sentence"><span id="sentence-text">Ekşi maya ekmek üstünde iki poşe yumurta, yarım avokado.</span><span class="caret" id="caret" aria-hidden="true" hidden></span></p>
+        <ul class="demo__parts" id="parts">
+          <li><span>2 poşe yumurta</span><b class="num">12,4 g</b></li>
+          <li><span>2 dilim ekşi maya</span><b class="num">8,1 g</b></li>
+          <li><span>yarım avokado</span><b class="num">2 g</b></li>
+        </ul>
         <div class="demo__total">
           <div>
             <p class="eyebrow">Protein</p>
-            <p class="demo__gram"><span class="num" id="protein">0</span><span>g</span></p>
+            <p class="demo__gram"><span class="num" id="protein">22,5</span><span>g</span></p>
           </div>
-          <p class="demo__kcal num"><span id="kcal">0</span> kcal<br>150 g'lık güne karşılık</p>
+          <p class="demo__kcal num"><span id="kcal">505</span> kcal<br>150 g'lık güne karşılık</p>
         </div>
         <div class="meter">
-          <p class="meter__label"><span>Lösin <span class="num" id="leu">0</span> g</span><span class="meter__state" id="leu-state"></span></p>
+          <p class="meter__label"><span>Lösin <span class="num" id="leu">1,8</span> g</span><span class="meter__state" id="leu-state" data-state="under">Eşiğin altında</span></p>
           <div class="meter__track">
             <span class="meter__band" style="left:50%;width:10%"></span>
             <span class="meter__dot" id="leu-dot" style="transform:translate3d(0,0,0)"></span>
           </div>
           <p class="meter__scale"><span>0</span><span>2,5&nbsp;ile&nbsp;3 g eşik</span><span>5 g</span></p>
         </div>
-        <div class="demo__chips" id="chips" role="group" aria-label="Örnek öğünler"></div>
+        <div class="demo__chips" id="chips" role="group" aria-label="Örnek öğünler">
+          <button type="button" class="chip" aria-pressed="true">Yumurtalı ekmek</button>
+          <button type="button" class="chip" aria-pressed="false">Yoğurt ve yulaf</button>
+          <button type="button" class="chip" aria-pressed="false">Tavuk, pilav, brokoli</button>
+        </div>
         <p class="demo__foot">Örnek kayıtlar. Uygulamada her sayı düzenlenebilir.</p>
       </figure>
     </div>

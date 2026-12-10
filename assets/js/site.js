@@ -13,7 +13,6 @@
     {
       en: 'Two poached eggs on sourdough, half an avocado.',
       tr: 'Ekşi maya ekmek üstünde iki poşe yumurta, yarım avokado.',
-      chip: ['Eggs on sourdough', 'Yumurtalı ekmek'],
       parts: [
         ['2 poached eggs', '2 poşe yumurta', 12.4],
         ['2 slices sourdough', '2 dilim ekşi maya', 8.1],
@@ -25,7 +24,6 @@
     {
       en: 'Greek yogurt with oats and berries.',
       tr: 'Yulaf ve meyveli süzme yoğurt.',
-      chip: ['Yogurt and oats', 'Yoğurt ve yulaf'],
       parts: [
         ['Greek yogurt, 200 g', 'Süzme yoğurt, 200 g', 20.0],
         ['Oats, 40 g', 'Yulaf, 40 g', 5.2],
@@ -37,7 +35,6 @@
     {
       en: 'Chicken breast with rice and broccoli.',
       tr: 'Tavuk göğsü, pilav ve brokoli.',
-      chip: ['Chicken, rice, broccoli', 'Tavuk, pilav, brokoli'],
       parts: [
         ['Chicken breast, 150 g', 'Tavuk göğsü, 150 g', 46.5],
         ['Rice, 180 g', 'Pilav, 180 g', 4.6],
@@ -224,18 +221,16 @@
   }
 
   if (el.chips && el.parts) {
-    MEALS.forEach(function (meal, i) {
-      var b = document.createElement('button');
-      b.type = 'button';
-      b.className = 'chip';
-      b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
-      b.textContent = meal.chip[tr ? 1 : 0];
+    Array.prototype.forEach.call(el.chips.querySelectorAll('.chip'), function (b, i) {
       b.addEventListener('click', function () { show(i, false); });
-      el.chips.appendChild(b);
     });
 
-    /* first frame stays resolved, then the card plays its one intro when it is really on screen */
-    show(0, false);
+    /* the markup already carries the resolved first entry; the card only plays its intro on screen */
+    shown = { p: proteinOf(MEALS[0]), k: MEALS[0].kcal, l: MEALS[0].leu };
+    placeDot(MEALS[0].leu, false);
+    var st0 = stateOf(MEALS[0].leu);
+    if (el.state) { el.state.dataset.state = st0[0]; el.state.textContent = st0[1]; }
+
     var played = false;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
