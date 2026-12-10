@@ -159,6 +159,28 @@
 
   var current = 0;
 
+  /* rows are built up front so the card never changes height; they only fade in on the beat */
+  function fadeRowsIn(meal, at) {
+    renderParts(meal, false);
+    var rows = el.parts.children;
+    Array.prototype.forEach.call(rows, function (li) {
+      li.style.transition = 'none';
+      li.style.opacity = reduced ? '1' : '0';
+      li.style.transform = reduced ? 'none' : 'translate3d(0,6px,0)';
+    });
+    if (reduced) return;
+    setTimeout(function () {
+      Array.prototype.forEach.call(rows, function (li, i) {
+        li.style.transition = 'opacity .45s var(--ease), transform .45s var(--ease)';
+        li.style.transitionDelay = (i * 90) + 'ms';
+        requestAnimationFrame(function () {
+          li.style.opacity = '1';
+          li.style.transform = 'none';
+        });
+      });
+    }, at);
+  }
+
   function show(index, withIntro) {
     current = index;
     var meal = MEALS[index];
@@ -170,15 +192,15 @@
     });
 
     if (withIntro) {
-      el.parts.textContent = '';
+      /* rows keep their height during the intro: clearing them cost 0.18 CLS on desktop */
+      var delay = reduced ? 0 : meal[lang].length * 18 + 200;
+      fadeRowsIn(meal, delay);
       shown = { p: 0, k: 0, l: 0 };
       paint(shown);
       if (el.state) el.state.textContent = '';
       placeDot(0, false);
       type(meal[lang], 18);
-      var delay = reduced ? 0 : meal[lang].length * 18 + 200;
       setTimeout(function () {
-        renderParts(meal, true);
         countTo(target, 850);
         placeDot(meal.leu, true);
         setTimeout(function () {
