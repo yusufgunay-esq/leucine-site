@@ -259,12 +259,12 @@ p { margin: 0 0 18px; }
   color: var(--mut-ink);
 }
 .demo__time { font-size: 12.5px; color: var(--mut-ink); }
-/* Reserve two lines on desktop and three on phone so typing never shifts the page. */
+/* Reserve three lines everywhere. Two would be enough in Newsreader, but the fallback face
+   wraps the same sentence to three, and the swap then yanked the card upward (0.10 CLS). */
 .demo__sentence {
   font-family: var(--serif); font-size: clamp(1.3rem, 2.4vw, 1.58rem); line-height: 1.36;
-  letter-spacing: -.01em; min-height: 2.8em; padding: 20px 0 4px; color: var(--tx);
+  letter-spacing: -.01em; min-height: 4.1em; padding: 20px 0 4px; color: var(--tx);
 }
-@media (max-width: 1010px) { .demo__sentence { min-height: 4.1em; } }
 .caret {
   display: inline-block; width: 2px; height: .95em; margin-left: 2px;
   vertical-align: -.12em; background: var(--acc);
