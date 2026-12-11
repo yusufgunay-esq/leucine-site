@@ -486,6 +486,9 @@ p { margin: 0 0 18px; }
 .close .btn--primary { background: var(--inv-tx); color: var(--inv-bg); }
 .close .btn--primary:hover { background: color-mix(in srgb, var(--inv-tx) 88%, var(--acc)); }
 
+.close .about-line { margin-top: 26px; max-width: 52ch; color: color-mix(in srgb, var(--inv-tx) 72%, transparent); }
+.close .about-line strong { color: var(--inv-tx); font-weight: 600; letter-spacing: .02em; }
+
 /* footer */
 .foot { padding-block: clamp(48px, 7vw, 76px) 40px; }
 .foot__grid { display: grid; gap: 34px; grid-template-columns: minmax(0, 1fr); }
