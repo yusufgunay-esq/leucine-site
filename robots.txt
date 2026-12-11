@@ -1,4 +1,33 @@
 User-agent: *
 Allow: /
 
+# Answer engines and crawlers are welcome on purpose: this page is public marketing
+# material, and being quotable in an AI answer is the point. Nothing private lives here.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://yusufgunay-esq.github.io/leucine-site/sitemap.xml
