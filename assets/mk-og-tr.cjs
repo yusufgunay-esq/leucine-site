@@ -12,7 +12,7 @@ const reps = [
    '<b>Android 8.0+</b> · Türkçe ve İngilizce · Yerel öncelikli<br>Analitik SDK yok, reklam pikseli yok, simsar yok.'],
   ['Leucine in one meal', 'Tek öğünde lösin'],
   ['<span>Breakfast</span><b>1.8 g</b>', '<span>Kahvaltı</span><b>1,8 g</b>'],
-  ['<span>Yogurt and oats</span><b>2.7 g</b>', '<span>Yoğurt ve yulaf</span><b>2,7 g</b>'],
+  ['<span>Yogurt and oats</span><b>2.6 g</b>', '<span>Yoğurt ve yulaf</span><b>2,6 g</b>'],
   ['<span>Chicken, rice, broccoli</span><b>3.9 g</b>', '<span>Tavuk, pilav, brokoli</span><b>3,9 g</b>'],
   ['One scale, 0 to 5 g. The band is the 2.5 to 3 g range.', 'Aynı ölçek, 0 ile 5 g. Bant 2,5 ile 3 g.']
 ];

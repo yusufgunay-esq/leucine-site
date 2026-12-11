@@ -22,15 +22,15 @@
       leu: 1.8
     },
     {
-      en: 'Greek yogurt with oats and berries.',
-      tr: 'Yulaf ve meyveli süzme yoğurt.',
+      en: 'Yogurt with oats and berries.',
+      tr: 'Yulaf ve meyveli yoğurt.',
       parts: [
-        ['Greek yogurt, 200 g', 'Süzme yoğurt, 200 g', 20.0],
+        ['Yogurt, 220 g', 'Yoğurt, 220 g', 22.0],
         ['Oats, 40 g', 'Yulaf, 40 g', 5.2],
         ['Berries, 80 g', 'Meyve, 80 g', 1.2]
       ],
       kcal: 320,
-      leu: 2.7
+      leu: 2.6
     },
     {
       en: 'Chicken breast with rice and broccoli.',
