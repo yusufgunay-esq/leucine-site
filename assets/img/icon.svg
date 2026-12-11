@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <!-- Leucine: one track band bent into an L, split by a lane line. Forest tile, ivory track. -->
+  <!-- Leucine: a two-leaf sprout rising from a single point. Forest tile, ivory mark.
+       The same drawing sits in the site header. Change it here and in
+       scripts/generate-android-icons.js (sproutMark), or the two drift apart. -->
   <rect width="1024" height="1024" fill="#2D4E29"/>
-  <g id="mark">
-    <path d="M 305 212 L 305 512 A 255 255 0 0 0 560 767 L 780 767" fill="none" stroke="#F4F3EC" stroke-width="90"/>
-    <path d="M 415 212 L 415 512 A 145 145 0 0 0 560 657 L 780 657" fill="none" stroke="#F4F3EC" stroke-width="90"/>
+  <g id="mark" fill="#F4F3EC" transform="translate(32 -64) scale(40)">
+    <path d="M12 21c0-6.2 3.4-10.6 8-12.3C19.4 15.2 16.2 19.4 12 21Z"/>
+    <path d="M12 21C9.6 15.5 5.6 12.6 4 8c4.6.6 7.6 3.3 8 8.2"/>
   </g>
 </svg>

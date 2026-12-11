@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/img/icon-192.png" width="88" alt="Leucine: a two-leaf sprout on a forest green tile">
+
 # LEUCINE
 
 **Protein, precisely.**
